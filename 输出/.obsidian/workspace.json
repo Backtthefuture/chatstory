@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "7160c3e079d2739d",
+    "type": "split",
+    "children": [
+      {
+        "id": "a34f5c6e27a0d4dc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2e84f08922d0f685",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.11.4"
+            }
+          },
+          {
+            "id": "9f9f0ed4e9419655",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
+          },
+          {
+            "id": "afe8f9b52e9bd9db",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.5"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.11.5"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f0d6e00cdc469a10",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d24742003048aa9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e5d47aedb310b0f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "192c6ab42735a5ec",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "221765e72ccaad7b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "922cf1fabb676485",
+    "type": "split",
+    "children": [
+      {
+        "id": "e95d3564a48b3808",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2827e3d398d7905e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "录视频不准备，数据反而爆了.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "录视频不准备，数据反而爆了 的反向链接列表"
+            }
+          },
+          {
+            "id": "bbf446a5fda62f63",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "录视频不准备，数据反而爆了.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "录视频不准备，数据反而爆了 的出链列表"
+            }
+          },
+          {
+            "id": "59506425c1977c24",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "08cae3e16974d1bc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "545c91eb89a69184",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "录视频不准备，数据反而爆了.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "录视频不准备，数据反而爆了 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "afe8f9b52e9bd9db",
+  "lastOpenFiles": [
+    "未命名.md",
+    "录视频不准备，数据反而爆了.md",
+    "我用n8n+飞书监控了100 个AI头部公众号动态，借势解决「选题」困境.md",
+    "大半天 vs 1小时，我再也不碰n8n了.md",
+    "AI编程不是编程，是一种思维方式.md",
+    "Clippings",
+    "MCN老板花了100万，我说这Skills就能做.md"
+  ]
+}
